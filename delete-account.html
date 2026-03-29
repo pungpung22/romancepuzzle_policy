@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>계정 삭제 안내 - Romance Puzzle</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans KR', sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.8;
+        }
+        .header {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c026d3 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .header h1 { font-size: 28px; margin-bottom: 10px; }
+        .header p { opacity: 0.9; }
+        .container { max-width: 800px; margin: 0 auto; padding: 40px 20px; }
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .warning-card {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e6 100%);
+            border: 2px solid #ff6b9d;
+        }
+        h2 { color: #ff6b9d; margin-bottom: 15px; font-size: 20px; }
+        h3 { color: #333; margin: 20px 0 10px; font-size: 17px; }
+        p, li { color: #555; margin-bottom: 10px; }
+        ul { padding-left: 20px; }
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .step-number {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c026d3 100%);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        .step-content { flex: 1; }
+        .step-title { font-weight: bold; color: #333; margin-bottom: 5px; }
+        .warning-text { color: #c026d3; font-weight: bold; }
+        .email-link { color: #ff6b9d; text-decoration: none; font-weight: bold; }
+        .email-link:hover { text-decoration: underline; }
+        .back-link { display: inline-block; margin-top: 20px; color: #ff6b9d; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        .data-list { background: #f8f9fa; border-radius: 10px; padding: 20px; margin-top: 15px; }
+        .data-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .data-list li:last-child { border-bottom: none; }
+        .lang-bar { text-align: center; margin-bottom: 20px; }
+        .lang-bar a { color: #ff6b9d; text-decoration: none; margin: 0 8px; font-size: 14px; }
+        .lang-bar a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>계정 삭제 안내</h1>
+        <p>Romance Puzzle: Number Link</p>
+    </div>
+
+    <div class="container">
+        <div class="lang-bar">
+            <a href="delete-account-en.html">🇺🇸 English</a> |
+            <a href="delete-account-ja.html">🇯🇵 日本語</a>
+        </div>
+
+        <div class="card warning-card">
+            <h2>⚠️ 삭제 전 꼭 확인하세요</h2>
+            <p class="warning-text">계정을 삭제하면 모든 데이터가 영구적으로 삭제되며, 복구할 수 없습니다.</p>
+            <p>보유한 코인, 잠금 해제된 콘텐츠(사진/영상), 구매 내역, 게임 기록 등 모든 정보가 사라집니다. 코인 잔액은 환불되지 않으니 신중하게 결정해 주세요.</p>
+        </div>
+
+        <div class="card">
+            <h2>📱 앱에서 삭제하기</h2>
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <div class="step-title">앱 실행 및 로그인</div>
+                    <p>Romance Puzzle: Number Link 앱을 실행하고 계정에 로그인합니다.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <div class="step-title">설정 탭 이동</div>
+                    <p>하단 메뉴에서 <strong>설정(⚙️)</strong> 탭을 탭합니다.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <div class="step-title">회원탈퇴 선택</div>
+                    <p>계정 섹션 하단의 <strong>"회원탈퇴"</strong> 버튼을 탭합니다.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <div class="step-title">삭제 확인</div>
+                    <p>안내 메시지를 확인하고 <strong>"회원탈퇴"</strong> 버튼을 탭하면 계정과 모든 데이터가 즉시 삭제됩니다.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📧 이메일로 삭제 요청하기</h2>
+            <p>앱에서 삭제가 어려운 경우, 이메일로 요청하실 수 있습니다.</p>
+            <ul>
+                <li>수신: <a href="mailto:pung0805@gmail.com" class="email-link">pung0805@gmail.com</a></li>
+                <li>제목: [Romance Puzzle] 계정 삭제 요청</li>
+                <li>내용: 가입하신 이메일 주소 또는 계정 정보를 포함해 주세요</li>
+            </ul>
+            <p>요청 확인 후 <strong>영업일 기준 3일 이내</strong>에 처리됩니다.</p>
+        </div>
+
+        <div class="card">
+            <h2>🗑️ 삭제되는 데이터</h2>
+            <p>계정 삭제 시 다음 데이터가 모두 영구 삭제됩니다:</p>
+            <ul class="data-list">
+                <li>💕 회원 정보 (이메일, 이름, 프로필 사진)</li>
+                <li>🪙 코인 잔액 및 거래 내역</li>
+                <li>🖼️ 잠금 해제된 사진/영상 목록</li>
+                <li>🎮 게임 진행 기록 (스테이지, 이동 횟수 등)</li>
+                <li>🛍️ 인앱 결제 내역</li>
+                <li>📅 일일 출석 보상 기록</li>
+                <li>📊 모든 서비스 이용 기록</li>
+            </ul>
+            <p style="margin-top:15px;"><strong>※ 코인 잔액은 환불되지 않습니다.</strong></p>
+        </div>
+
+        <div class="card">
+            <h2>❓ 자주 묻는 질문</h2>
+            <h3>Q. 삭제 후 같은 계정으로 다시 가입할 수 있나요?</h3>
+            <p>네, 가능합니다. 다만 이전 데이터(코인, 잠금 해제 목록 등)는 복구되지 않으며 새로운 회원으로 시작됩니다.</p>
+
+            <h3>Q. 잠금 해제한 콘텐츠는 환불되나요?</h3>
+            <p>아니요, 코인으로 잠금 해제한 콘텐츠 및 사용된 코인은 환불되지 않습니다.</p>
+
+            <h3>Q. 삭제 처리는 얼마나 걸리나요?</h3>
+            <p>앱 내 삭제는 즉시 처리됩니다. 이메일 요청 시 영업일 기준 3일 이내에 처리됩니다.</p>
+        </div>
+
+        <div class="card">
+            <h2>📞 문의</h2>
+            <p>계정 삭제와 관련하여 궁금한 점이 있으시면 언제든 문의해 주세요.</p>
+            <ul>
+                <li>운영자: 풍풍스튜디</li>
+                <li>이메일: <a href="mailto:pung0805@gmail.com" class="email-link">pung0805@gmail.com</a></li>
+            </ul>
+        </div>
+
+        <p style="text-align: center;">
+            <a href="privacy.html" class="back-link">← 개인정보처리방침 보기</a>
+            &nbsp;&nbsp;|&nbsp;&nbsp;
+            <a href="index.html" class="back-link">메인으로 돌아가기</a>
+        </p>
+    </div>
+</body>
+</html>
