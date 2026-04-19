@@ -7,7 +7,7 @@
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans JP', sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', sans-serif;
             background: #f5f5f5;
             color: #333;
             line-height: 1.8;
@@ -28,16 +28,50 @@
             margin-bottom: 20px;
             box-shadow: 0 2px 10px rgba(0,0,0,0.1);
         }
-        h2 { color: #ff6b9d; margin-bottom: 15px; font-size: 20px; }
+        .toc-card {
+            background: linear-gradient(135deg, #fff5f8 0%, #fce7f3 100%);
+            border: 1px solid #ffd4e3;
+        }
+        .toc-card ol { padding-left: 24px; }
+        .toc-card li { margin-bottom: 6px; font-size: 15px; }
+        .toc-card a { color: #c026d3; text-decoration: none; }
+        .toc-card a:hover { text-decoration: underline; }
+        h2 { color: #ff6b9d; margin-bottom: 15px; font-size: 20px; scroll-margin-top: 20px; }
         h3 { color: #333; margin: 20px 0 10px; font-size: 17px; }
-        p, li { color: #555; margin-bottom: 10px; }
-        ul { padding-left: 20px; }
+        p, li { color: #444; margin-bottom: 10px; font-size: 15px; }
+        ul, ol { padding-left: 20px; }
+        strong { color: #1a1a1a; }
         .date { text-align: center; color: #888; margin-top: 30px; }
         .back-link { display: inline-block; margin-top: 20px; color: #ff6b9d; text-decoration: none; }
         .back-link:hover { text-decoration: underline; }
         .lang-bar { text-align: center; margin-bottom: 20px; }
         .lang-bar a { color: #ff6b9d; text-decoration: none; margin: 0 8px; font-size: 14px; }
         .lang-bar a:hover { text-decoration: underline; }
+        .meta-box {
+            background: #fff5f8;
+            border-left: 4px solid #ff6b9d;
+            padding: 14px 18px;
+            margin: 15px 0;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+            color: #444;
+        }
+        th { background: #fdf2f8; color: #c026d3; font-weight: 600; }
+        a { color: #ff6b9d; }
+        .note { font-size: 13px; color: #666; }
+        .toc-card h2 { color: #c026d3; font-size: 18px; margin-bottom: 12px; }
     </style>
 </head>
 <body>
@@ -53,116 +87,334 @@
         </div>
 
         <div class="card">
-            <h2>1. 個人情報の収集・利用目的</h2>
-            <p>풍풍스튜디（以下「運営者」）が提供する Romance Puzzle: Number Link（以下「アプリ」）は、以下の目的で個人情報を収集・利用します：</p>
+            <div class="meta-box">
+                <strong>サービス名:</strong> Romance Puzzle: Number Link<br>
+                <strong>運営者:</strong> PungPung Studi (お問い合わせ: pung0805@gmail.com)<br>
+                <strong>最終改定日:</strong> 2026年4月19日<br>
+                <strong>施行日:</strong> 2026年4月19日
+            </div>
+            <p>PungPung Studi(以下「運営者」)は利用者のプライバシーを尊重し、日本の個人情報保護法、韓国の個人情報保護法(PIPA)、EU GDPR、米カリフォルニア州CCPA/CPRA等、適用される個人情報保護法令を遵守します。本プライバシーポリシーは、Romance Puzzle: Number Link(以下「本アプリ」)が利用者の個人情報をどのように収集・利用・保管・削除するかを説明します。</p>
+        </div>
+
+        <div class="card toc-card">
+            <h2>📑 目次</h2>
+            <ol>
+                <li><a href="#s1">個人情報の処理目的</a></li>
+                <li><a href="#s2">収集する個人情報の項目と方法</a></li>
+                <li><a href="#s3">個人情報の保有および利用期間</a></li>
+                <li><a href="#s4">個人情報の第三者提供</a></li>
+                <li><a href="#s5">個人情報の取扱いの委託</a></li>
+                <li><a href="#s6">個人情報の国外移転</a></li>
+                <li><a href="#s7">クッキーおよびローカルストレージ</a></li>
+                <li><a href="#s8">広告サービスと広告ID</a></li>
+                <li><a href="#s9">個人情報の安全管理措置</a></li>
+                <li><a href="#s10">利用者の権利と行使方法</a></li>
+                <li><a href="#s11">18歳未満の利用について</a></li>
+                <li><a href="#s12">コンテンツ通報の処理</a></li>
+                <li><a href="#s13">アプリ権限の使用について</a></li>
+                <li><a href="#s14">個人情報の廃棄手続きおよび方法</a></li>
+                <li><a href="#s15">個人情報保護責任者</a></li>
+                <li><a href="#s16">苦情・相談窓口</a></li>
+                <li><a href="#s17">プライバシーポリシーの変更</a></li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2 id="s1">1. 個人情報の処理目的</h2>
+            <p>本アプリは以下の目的のために個人情報を処理します。目的が変更される場合は、事前に同意を得ます。</p>
             <ul>
-                <li>会員登録・管理：本人確認、個人識別</li>
-                <li>サービス提供：パズルゲームの進行、コイン残高管理、コンテンツ解放履歴の管理</li>
-                <li>決済処理：アプリ内課金の検証および購入履歴の管理</li>
-                <li>サービス改善：利用記録の分析によるゲームおよびコンテンツの改善</li>
-                <li>広告配信：Google AdMobによるパーソナライズ広告の掲載</li>
+                <li><strong>会員登録および管理:</strong> 会員制サービスの提供、本人確認、重複登録および不正利用の防止</li>
+                <li><strong>サービス提供:</strong> ナンバーリンクパズルの進行状況の保存、コイン残高の管理、コンテンツロック解除権限の管理、出席ボーナスの付与</li>
+                <li><strong>決済および返金処理:</strong> アプリ内課金の検証、購入履歴の管理、返金・紛争対応</li>
+                <li><strong>広告配信:</strong> Google AdMobを通じた広告配信および効果測定</li>
+                <li><strong>サービス改善および統計:</strong> 利用記録分析によるゲームバランシング、コンテンツ改善、障害対応</li>
+                <li><strong>法的義務の履行:</strong> 電子商取引法等関連法令で求められる保存義務の履行</li>
             </ul>
         </div>
 
         <div class="card">
-            <h2>2. 収集する個人情報の項目</h2>
-            <h3>会員登録時に収集する情報</h3>
-            <ul>
-                <li>Googleアカウント情報：メールアドレス、表示名、プロフィール画像URL（Android）</li>
-                <li>Appleアカウント情報：メールアドレス、表示名（iOS）</li>
-            </ul>
-            <h3>サービス利用中に生成される情報</h3>
-            <ul>
-                <li>ゲーム進行情報（ステージ、移動回数、クリア記録）</li>
-                <li>コイン残高およびコイン取引履歴</li>
-                <li>解放済みコンテンツ（写真・動画）リスト</li>
-                <li>アプリ内課金記録（商品ID、取引ID、決済状態）</li>
-                <li>広告削除権の所持状況</li>
-                <li>デイリー出席報酬の受取履歴</li>
-                <li>サービス利用記録・アクセスログ</li>
-            </ul>
-            <h3>広告サービスによる収集</h3>
-            <p>アプリはGoogle AdMobを利用して広告を配信します。AdMobは以下の情報を収集する場合があります：</p>
-            <ul>
-                <li>端末識別子（広告ID）</li>
-                <li>アプリ使用データおよび広告インタラクション記録</li>
-            </ul>
-            <p>詳細は<a href="https://policies.google.com/privacy" target="_blank" style="color:#ff6b9d;">Googleプライバシーポリシー</a>をご確認ください。</p>
-        </div>
+            <h2 id="s2">2. 収集する個人情報の項目と方法</h2>
 
-        <div class="card">
-            <h2>3. 個人情報の保有期間</h2>
-            <ul>
-                <li>退会時：アプリ関連データは即時削除</li>
-                <li>決済記録：関連法令に基づき5年間保管後削除</li>
-                <li>サービス利用記録：退会時に即時削除</li>
-            </ul>
-        </div>
+            <h3>2-1. 利用者が直接入力・提供する情報</h3>
+            <table>
+                <thead>
+                    <tr><th>区分</th><th>収集項目</th><th>収集時点</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ソーシャルログイン (Google - Android)</td>
+                        <td>メールアドレス、名前、プロフィール画像URL、OAuth識別子</td>
+                        <td>初回ログイン時</td>
+                    </tr>
+                    <tr>
+                        <td>ソーシャルログイン (Apple - iOS)</td>
+                        <td>メールアドレス(リレー可能)、名前(任意)、OAuth識別子</td>
+                        <td>初回ログイン時</td>
+                    </tr>
+                    <tr>
+                        <td>決済情報</td>
+                        <td>商品ID、取引ID、決済状態、レシートトークン<br><span class="note">※ カード番号・金融情報等はストアが処理し、本アプリは収集しません。</span></td>
+                        <td>アプリ内課金時</td>
+                    </tr>
+                    <tr>
+                        <td>コンテンツ通報</td>
+                        <td>通報対象コンテンツID、通報理由</td>
+                        <td>通報機能使用時</td>
+                    </tr>
+                </tbody>
+            </table>
 
-        <div class="card">
-            <h2>4. 第三者提供・委託</h2>
-            <p>アプリはサービス運営のため、以下の事業者に処理を委託します：</p>
+            <h3>2-2. サービス利用過程で自動生成される情報</h3>
             <ul>
-                <li><strong>Supabase（米国）：</strong>会員認証、データベースの保存・管理</li>
-                <li><strong>Cloudflare（米国）：</strong>コンテンツ（写真・動画）CDN配信</li>
-                <li><strong>Google AdMob（米国）：</strong>広告サービスの提供</li>
-                <li><strong>Google Play / Apple App Store：</strong>アプリ内決済処理</li>
+                <li>ゲーム進行記録(ボードサイズ、クリアステージ、移動回数、ヒント使用)</li>
+                <li>コイン残高および取引履歴(獲得・使用・付与)</li>
+                <li>コンテンツロック解除リスト、写真保存権限リスト</li>
+                <li>広告除去権限(remove_ads)の保有状態</li>
+                <li>デイリー出席ボーナス受領記録、最終ログイン時刻</li>
+                <li>アクセスログ、IPアドレス、サービス利用時刻</li>
+                <li>デバイス情報(OS種類/バージョン、機種、言語/地域設定、アプリバージョン)</li>
             </ul>
-            <p>各事業者はサービス提供の目的以外で個人情報を利用しません。</p>
-        </div>
 
-        <div class="card">
-            <h2>5. 個人情報の廃棄</h2>
+            <h3>2-3. 第三者SDKが自動収集する情報</h3>
             <ul>
-                <li>電子ファイル：復元不可能な技術的方法により削除</li>
-                <li>データベース記録：該当レコードを即時削除</li>
+                <li><strong>Google AdMob / Google User Messaging Platform (UMP):</strong> 広告識別子(AAID / IDFA)、IPアドレス、広告表示・クリック記録、同意状態</li>
+                <li><strong>Supabase Auth:</strong> セッショントークン、IPアドレス、User-Agent</li>
+                <li><strong>Google Play / Apple App Store (決済SDK):</strong> レシートトークン、購入状態</li>
             </ul>
-        </div>
 
-        <div class="card">
-            <h2>6. 利用者の権利</h2>
-            <p>利用者はいつでも以下の権利を行使できます：</p>
+            <h3>2-4. 収集方法</h3>
             <ul>
-                <li>個人情報の閲覧請求</li>
-                <li>誤りがある場合の訂正請求</li>
-                <li>削除請求</li>
-                <li>処理停止請求</li>
-            </ul>
-            <p>アプリ内設定またはメール（<a href="mailto:pung0805@gmail.com" style="color:#ff6b9d;">pung0805@gmail.com</a>）にてご連絡ください。</p>
-        </div>
-
-        <div class="card">
-            <h2>7. アカウント削除方法</h2>
-            <ul>
-                <li><strong>アプリ内：</strong>設定タブ → 退会ボタン</li>
-                <li><strong>メール：</strong>pung0805@gmail.com</li>
-            </ul>
-            <p>アカウント削除時に以下のデータが即時・永久に削除されます：</p>
-            <ul>
-                <li>会員情報（メール、名前、プロフィール画像）</li>
-                <li>コイン残高・取引履歴</li>
-                <li>解放済みコンテンツリスト</li>
-                <li>ゲーム進行記録</li>
-                <li>すべてのサービス利用記録</li>
-            </ul>
-            <p><strong>削除されたデータは復元できません。ご注意ください。</strong></p>
-            <p><a href="delete-account-ja.html" class="back-link">アカウント削除の詳細ガイドを見る →</a></p>
-        </div>
-
-        <div class="card">
-            <h2>8. 個人情報保護責任者</h2>
-            <ul>
-                <li>運営者：풍풍스튜디（PungPung Studio）</li>
-                <li>メール：<a href="mailto:pung0805@gmail.com" style="color:#ff6b9d;">pung0805@gmail.com</a></li>
+                <li>利用者のソーシャルログインおよびアプリ内入力</li>
+                <li>アプリサービス利用過程での自動収集</li>
+                <li>アプリ内課金ストアからの購入情報の受信</li>
+                <li>広告・分析SDKによる自動収集</li>
             </ul>
         </div>
 
         <div class="card">
-            <h2>9. プライバシーポリシーの変更</h2>
-            <p>本ポリシーは施行日より適用されます。重要な変更がある場合は、施行の7日前までにアプリ内通知または本ページにてお知らせします。</p>
+            <h2 id="s3">3. 個人情報の保有および利用期間</h2>
+            <p>利用者の個人情報は、収集・利用目的が達成されると遅滞なく廃棄します。ただし、関連法令による保存義務がある場合は下記の期間保存した後に廃棄します。</p>
+            <table>
+                <thead>
+                    <tr><th>区分</th><th>保有期間</th><th>根拠</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>会員アカウント情報</td><td>退会時まで</td><td>利用者の同意</td></tr>
+                    <tr><td>ゲーム進行 / コイン / ロック解除履歴</td><td>退会時まで</td><td>利用者の同意</td></tr>
+                    <tr><td>アプリ内課金履歴</td><td>5年</td><td>韓国電子商取引法第6条</td></tr>
+                    <tr><td>消費者の不満または紛争処理記録</td><td>3年</td><td>韓国電子商取引法第6条</td></tr>
+                    <tr><td>アクセスログ、IPアドレス</td><td>3ヶ月</td><td>通信秘密保護法第15条の2</td></tr>
+                    <tr><td>コンテンツ通報記録</td><td>1年(悪意ある通報の防止目的)</td><td>利用者の同意</td></tr>
+                </tbody>
+            </table>
+            <p class="note">※ 退会後も法定保存期間中は最小限の識別子(取引ID等)が保持される場合があり、期間経過後に復元不可能な方法で廃棄されます。</p>
         </div>
 
-        <p class="date">施行日：2026年3月29日</p>
+        <div class="card">
+            <h2 id="s4">4. 個人情報の第三者提供</h2>
+            <p>本アプリは、原則として利用者の個人情報を外部に提供しません。ただし、以下の場合は例外とします:</p>
+            <ul>
+                <li>利用者が事前に同意した場合</li>
+                <li>法令の規定に基づく場合、または捜査目的で法令に定められた手続きと方法に従って捜査機関から要請があった場合</li>
+                <li>統計作成、学術研究、公益的記録保存のために仮名化して提供される場合</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2 id="s5">5. 個人情報の取扱いの委託</h2>
+            <p>円滑なサービス提供のため、以下のように個人情報の取扱いを委託しています。各委託先は、契約上、適用される個人情報保護法令を遵守する義務を負います。</p>
+            <table>
+                <thead>
+                    <tr><th>委託先</th><th>委託業務</th><th>委託項目</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Supabase, Inc.</td>
+                        <td>会員認証、データベース保存・管理、サーバーレス関数の実行</td>
+                        <td>メール、名前、OAuth識別子、ゲーム・決済データ、IPアドレス</td>
+                    </tr>
+                    <tr>
+                        <td>Cloudflare, Inc.</td>
+                        <td>コンテンツ(写真/動画)CDNおよびオブジェクトストレージ、署名付きURL発行</td>
+                        <td>IPアドレス、User-Agent、リクエストログ</td>
+                    </tr>
+                    <tr>
+                        <td>Google LLC (AdMob / UMP)</td>
+                        <td>広告配信、同意管理、効果測定</td>
+                        <td>広告識別子、IP、アプリイベントデータ</td>
+                    </tr>
+                    <tr>
+                        <td>Google LLC / Apple Inc.</td>
+                        <td>アプリ内課金およびレシート検証</td>
+                        <td>購入トークン、取引ID、購入状態</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2 id="s6">6. 個人情報の国外移転</h2>
+            <p>本アプリの一部の委託処理は、海外に所在する委託先を通じて行われます。韓国個人情報保護法第28条の8およびGDPR関連条項に従い、以下のとおり告知します。</p>
+            <table>
+                <thead>
+                    <tr><th>移転先</th><th>国</th><th>方法</th><th>項目</th><th>目的</th><th>保有期間</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Supabase, Inc.</td><td>アメリカ</td><td>HTTPS</td><td>メール、名前、OAuth識別子、ゲーム・決済データ、IP</td><td>認証、データ保存</td><td>退会時まで(法定義務を除く)</td></tr>
+                    <tr><td>Cloudflare, Inc.</td><td>アメリカ</td><td>HTTPS</td><td>IP、User-Agent、リクエストログ</td><td>コンテンツCDN</td><td>Cloudflareの方針に従う</td></tr>
+                    <tr><td>Google LLC</td><td>アメリカ</td><td>HTTPS</td><td>広告識別子、IP、イベント、レシート</td><td>広告、決済検証</td><td>Googleの方針に従う</td></tr>
+                    <tr><td>Apple Inc.</td><td>アメリカ</td><td>HTTPS</td><td>購入トークン、取引ID</td><td>決済検証</td><td>Appleの方針に従う</td></tr>
+                </tbody>
+            </table>
+            <p class="note">利用者は国外移転を拒否する権利があります。ただし、拒否した場合、該当機能(ログイン・コンテンツ再生・広告・決済等)の利用が制限されることがあります。pung0805@gmail.com までご連絡いただければ、アカウントを退会処理いたします。</p>
+            <p class="note"><strong>EEA/UK居住者の場合:</strong> GoogleおよびAppleの標準契約条項(SCC)等に基づき適切な保護措置を講じています。<strong>カリフォルニア居住者(CCPA/CPRA)の場合:</strong> UMPにより管理される同意なく、法令に定める「販売」または「共有」(クロスコンテキスト行動ターゲティング広告)を行いません。</p>
+        </div>
+
+        <div class="card">
+            <h2 id="s7">7. クッキーおよびローカルストレージ</h2>
+            <p>本アプリはウェブクッキーを使用しませんが、サービス提供のためデバイス内ローカルストレージを使用します。</p>
+            <ul>
+                <li><strong>SharedPreferences (Android) / UserDefaults (iOS):</strong> アプリ設定(サウンド、言語)、UI状態、デイリー報酬スケジュール等の非識別情報</li>
+                <li><strong>暗号化セキュアストレージ:</strong> 認証セッショントークンを暗号化して保管</li>
+                <li><strong>アプリキャッシュ:</strong> 画像・動画サムネイルキャッシュ(デバイス内保存、アプリ削除時に除去)</li>
+            </ul>
+            <p>デバイス内に保存されたデータは、アプリ設定の「キャッシュ削除」機能、またはアプリ自体を削除することで除去できます。</p>
+        </div>
+
+        <div class="card">
+            <h2 id="s8">8. 広告サービスと広告ID</h2>
+            <p>本アプリは<strong>Google AdMob</strong>を通じてバナー広告およびリワード広告を配信します。広告配信のため、以下の情報がGoogleに送信・収集される場合があります。</p>
+            <ul>
+                <li>広告識別子(AAID / IDFA)</li>
+                <li>IPアドレスおよびおおよその位置情報</li>
+                <li>デバイス情報(OS、機種、言語)</li>
+                <li>アプリイベントおよび広告表示・クリック記録</li>
+            </ul>
+
+            <h3>UMP同意管理 (EEA / UK / 適用地域)</h3>
+            <p>本アプリはGoogle User Messaging Platform (UMP)を通じてパーソナライズ広告への同意を管理しており、利用者はアプリ設定からいつでも同意状態を変更できます。</p>
+
+            <h3>パーソナライズ広告の制限方法(広告IDオプトアウト)</h3>
+            <ul>
+                <li><strong>Android:</strong> 設定 → Google → 広告 → 「アプリ別にカスタマイズされた広告を削除」または「広告IDを削除」</li>
+                <li><strong>iOS:</strong> 設定 → プライバシーとセキュリティ → トラッキング → 「Appからのトラッキング要求を許可」をオフ、または Appleの広告配信の「パーソナライズされた広告」をオフ</li>
+            </ul>
+            <p>詳細は <a href="https://policies.google.com/technologies/ads" target="_blank">Google広告ポリシー</a> および <a href="https://policies.google.com/privacy" target="_blank">Googleプライバシーポリシー</a> をご確認ください。</p>
+        </div>
+
+        <div class="card">
+            <h2 id="s9">9. 個人情報の安全管理措置</h2>
+            <p>運営者は個人情報保護法第29条およびGDPR第32条に基づき、以下の安全管理措置を講じています。</p>
+            <h3>技術的措置</h3>
+            <ul>
+                <li>通信区間の暗号化 (HTTPS / TLS 1.2以上)</li>
+                <li>保存時の暗号化(認証トークン、機微な識別子)</li>
+                <li>SQLインジェクション等主要脆弱性の点検</li>
+                <li>データベースアクセス制御(Row-Level Security)</li>
+            </ul>
+            <h3>管理的措置</h3>
+            <ul>
+                <li>個人情報取扱担当者の最小化およびアクセス権限管理</li>
+                <li>定期的な個人情報保護教育</li>
+                <li>内部管理計画の策定と実施</li>
+            </ul>
+            <h3>物理的措置</h3>
+            <ul>
+                <li>クラウド委託先(Supabase、Cloudflare、Google、Apple)のセキュリティ認証(ISO 27001、SOC 2等)を通じたデータセンターセキュリティの確保</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2 id="s10">10. 利用者の権利と行使方法</h2>
+            <p>管轄によっては、利用者は以下の権利を行使できます。</p>
+            <ul>
+                <li>個人情報の開示請求</li>
+                <li>個人情報の訂正・削除請求</li>
+                <li>処理停止または反対権</li>
+                <li>データポータビリティ権(GDPR適用時)</li>
+                <li>同意の撤回(退会)</li>
+                <li>自動化された決定のみに基づく処理を受けない権利(該当する場合)</li>
+            </ul>
+            <p>権利行使はアプリ内「設定 → 退会」メニュー、またはメール(<a href="mailto:pung0805@gmail.com">pung0805@gmail.com</a>)にてご請求いただけます。運営者は遅滞なく対応し、通常30日以内に回答します。</p>
+        </div>
+
+        <div class="card">
+            <h2 id="s11">11. 18歳未満の利用について</h2>
+            <p>本アプリは成人向けコンテンツを含み、<strong>18歳未満の登録および利用を許可しません。</strong>(一部管轄では14歳未満)。18歳未満の個人情報を故意に収集せず、該当アカウントが判明した場合は直ちに削除します。保護者の方は pung0805@gmail.com までお知らせください。</p>
+        </div>
+
+        <div class="card">
+            <h2 id="s12">12. コンテンツ通報の処理</h2>
+            <p>ギャラリーでは不適切なコンテンツを通報する機能を提供しています。通報時は以下の情報が処理されます。</p>
+            <ul>
+                <li>通報者のアカウント識別子(内部ID、個人識別情報は含まれません)</li>
+                <li>通報対象のコンテンツIDおよび通報理由</li>
+                <li>通報受付時刻</li>
+            </ul>
+            <p>通報内容は運営者のみが閲覧し、コンテンツ審査およびサービス品質の維持目的以外には使用されません。悪意ある・繰り返しの虚偽通報は利用制限の理由となります。</p>
+        </div>
+
+        <div class="card">
+            <h2 id="s13">13. アプリ権限の使用について</h2>
+            <p>本アプリはサービス提供のため以下のデバイス権限を使用します。権限はデバイス設定でいつでも解除できますが、解除時は該当機能が制限されます。</p>
+            <table>
+                <thead>
+                    <tr><th>権限</th><th>使用目的</th><th>必須/任意</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>インターネット(ネットワーク)</td><td>コンテンツダウンロード、ログイン、決済、広告</td><td>必須</td></tr>
+                    <tr><td>写真/メディア保存 (Android MediaStore)</td><td>ギャラリーコンテンツを端末アルバムに保存</td><td>任意(保存機能使用時)</td></tr>
+                    <tr><td>広告ID (ad_id)</td><td>広告配信および効果測定</td><td>任意(オプトアウト可能)</td></tr>
+                    <tr><td>通知</td><td>デイリー報酬、お知らせ(今後追加予定)</td><td>任意</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card">
+            <h2 id="s14">14. 個人情報の廃棄手続きおよび方法</h2>
+            <p>利用者の個人情報は、収集・利用目的が達成されたとき、または保存期間が経過したときは遅滞なく廃棄されます。</p>
+            <h3>廃棄手続き</h3>
+            <ul>
+                <li>退会リクエスト受付 → 内部方針および法令確認 → アプリ関連データの即時削除 → 法定保存対象データは分離保管し期間経過後に廃棄</li>
+            </ul>
+            <h3>廃棄方法</h3>
+            <ul>
+                <li>電子ファイル形式で保存された個人情報: 復元不可能な技術的方法で削除</li>
+                <li>データベースレコード: 該当レコードを即時削除または仮名化</li>
+                <li>バックアップデータ: バックアップポリシーの周期に従って順次削除</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2 id="s15">15. 個人情報保護責任者</h2>
+            <p>運営者は個人情報取扱いの統括責任および苦情・被害救済のため、以下のとおり個人情報保護責任者を指定しています。</p>
+            <ul>
+                <li><strong>個人情報保護責任者:</strong> PungPung Studi代表</li>
+                <li><strong>連絡先:</strong> <a href="mailto:pung0805@gmail.com">pung0805@gmail.com</a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2 id="s16">16. 苦情・相談窓口</h2>
+            <p>個人情報に関する紛争解決・相談は以下の機関にお問い合わせいただけます。</p>
+            <ul>
+                <li><strong>韓国個人情報紛争調停委員会:</strong> +82-1833-6972 / <a href="https://www.kopico.go.kr" target="_blank">www.kopico.go.kr</a></li>
+                <li><strong>韓国KISA個人情報侵害申告センター:</strong> 118 (韓国国内) / <a href="https://privacy.kisa.or.kr" target="_blank">privacy.kisa.or.kr</a></li>
+                <li><strong>日本 個人情報保護委員会:</strong> 03-6457-9680 / <a href="https://www.ppc.go.jp" target="_blank">www.ppc.go.jp</a></li>
+            </ul>
+            <p class="note"><strong>EEA/UK居住者</strong>は現地の監督機関にも苦情を申し立てることができます。<strong>カリフォルニア居住者</strong>はカリフォルニアプライバシー保護機関(CPPA)に問い合わせできます。</p>
+        </div>
+
+        <div class="card">
+            <h2 id="s17">17. プライバシーポリシーの変更</h2>
+            <p>本プライバシーポリシーは施行日から適用され、法令および方針による変更内容の追加・削除・訂正がある場合は、変更事項の施行7日前からアプリ内のお知らせまたは本ページを通じて告知します。利用者の権利に重大な変更が生じる場合は最低30日前に告知し、必要に応じて再同意を求めることがあります。</p>
+            <ul>
+                <li>公告日: 2026年4月19日</li>
+                <li>施行日: 2026年4月19日</li>
+            </ul>
+        </div>
+
+        <p class="date">最終改定日: 2026年4月19日</p>
         <p style="text-align: center;"><a href="index.html" class="back-link">← メインに戻る</a></p>
     </div>
 </body>
